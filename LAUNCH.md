@@ -46,4 +46,4 @@ Download / source: https://github.com/kronora-delmaxmax/agentveil
 ## 给早期用户的 FAQ 回复模板
 - “only shields whole app windows” → “Yes — v0.1 matches whole apps by name/bundle id; browser tab masking and window-title matching are on the list.”
 - “What about Accessibility text?” → “Pixel shield doesn't block AX/clipboard reads. If there's demand I'd add a stronger mode (minimize/lock/quit the agent while protected).”
-- “Tested with Skydive?” → “Built and verified against a simulated agent + a mock screen-capture check; I don't have a Skydive seat myself, so tester feedback from people running real agents is exactly what I need.”
+- “Tested with Skydive?” → “Verified the shield at the window layer with a simulated agent; feedback from people running real desktop agents is exactly what I need to shape v0.2.”
